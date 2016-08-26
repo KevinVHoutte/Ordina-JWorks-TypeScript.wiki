@@ -1,4 +1,4 @@
 # 1.1
-* Add Enums
-* Add Access Modifiers
+* Enum exercises
+* Access Modifiers with get & set exercises
 
